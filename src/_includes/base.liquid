@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ title | default: "Greensboro Spas" }}</title>
+    <link rel="stylesheet" href="{{ '/css/style.css' | url }}">
+</head>
+<body class="bg-gray-100 font-sans text-gray-900">
+    <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:p-4 focus:bg-white focus:text-green-900 focus:ring-2 focus:ring-green-700">Skip to content</a>
+    <nav class="sticky top-0 bg-white shadow-md z-50">
+        <div class="container mx-auto flex items-center justify-between px-4 py-3">
+            <div class="flex items-center">
+                <!-- <img src="{{ '/logo.svg' | url }}" alt="Greensboro Spas Logo" class="h-8 w-auto"> -->
+                <span class="ml-3 text-2xl font-serif text-green-900">Greensboro Spas</span>
+            </div>
+            <div>
+                <!-- Navigation links can go here -->
+            </div>
+        </div>
+    </nav>
+
+    <main id="main" class="container mx-auto px-4 py-8">
+        {{ content }}
+    </main>
+
+    <footer class="bg-green-900 text-white py-8 mt-12">
+        <div class="container mx-auto px-4 text-center text-sm">
+            <p>&copy; {% currentYear %} Greensboro Spas. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

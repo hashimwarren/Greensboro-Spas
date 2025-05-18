@@ -1,0 +1,68 @@
+[
+    {
+        "name": "Tranquility Spa",
+        "description": "A relaxing day spa offering a variety of massage and wellness services.",
+        "rating": 5,
+        "reviews": 120,
+        "image": "/img/tranquility-spa.jpg",
+        "open_now": true,
+        "special_offer": false,
+        "services": ["Massage", "Facials", "Body Wraps"],
+        "location": "Downtown"
+    },
+    {
+        "name": "Urban Retreat Spa",
+        "description": "An oasis in the city with professional skin care treatments and more.",
+        "rating": 4,
+        "reviews": 95,
+        "image": "/img/urban-retreat-spa.jpg",
+        "open_now": false,
+        "special_offer": true,
+        "services": ["Skin Care", "Manicures", "Pedicures"],
+        "location": "Westside"
+    },
+    {
+        "name": "Serenity Wellness",
+        "description": "Holistic wellness spa specializing in therapeutic massages.",
+        "rating": 5,
+        "reviews": 150,
+        "image": "/img/serenity-wellness.jpg",
+        "open_now": true,
+        "special_offer": true,
+        "services": ["Therapeutic Massage", "Aromatherapy", "Reflexology"],
+        "location": "North End"
+    },
+    {
+        "name": "Blissful Escape",
+        "description": "Rejuvenating facials and spa treatments for a blissful escape.",
+        "rating": 4,
+        "reviews": 88,
+        "image": "/img/blissful-escape.jpg",
+        "open_now": true,
+        "special_offer": false,
+        "services": ["Facials", "Microdermabrasion", "Chemical Peels"],
+        "location": "Eastside"
+    },
+    {
+        "name": "The Gilded Lily Spa",
+        "description": "Luxurious treatments in an opulent setting. Experience pure indulgence.",
+        "rating": 5,
+        "reviews": 210,
+        "image": "/img/gilded-lily-spa.jpg",
+        "open_now": false,
+        "special_offer": false,
+        "services": ["Gold Facials", "Caviar Body Wraps", "Champagne Pedicures"],
+        "location": "Downtown"
+    },
+    {
+        "name": "Natural Elements Spa",
+        "description": "Organic and natural treatments to rejuvenate your body and mind.",
+        "rating": 4,
+        "reviews": 75,
+        "image": "/img/natural-elements-spa.jpg",
+        "open_now": true,
+        "special_offer": true,
+        "services": ["Organic Facials", "Herbal Massage", "Clay Masks"],
+        "location": "Southside"
+    }
+]
